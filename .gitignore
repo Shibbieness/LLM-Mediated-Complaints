@@ -1,0 +1,13 @@
+# Build artifacts and run output. Untracked is not enough on its own —
+# .gitignore only stops files that are not ALREADY committed, and the
+# Sovereign repo spent months with its publication guard red over two .pyc
+# files committed past an ignore rule that named them.
+__pycache__/
+*.pyc
+
+# Created by running the suite. The corpus a test writes is derived from the
+# test, and committing it would make a fixture look like data.
+complaint_data/
+*.db
+*.db-wal
+*.db-shm
